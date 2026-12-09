@@ -1,9 +1,9 @@
 # Wazuh Audit Attack Detection Lab
 
-Attacker (tlosint) VS Victim (Ubuntu) monitored by Wazuh + Auditd
+Attacker (linuxVM) VS Victim (Ubuntu) monitored by Wazuh + Auditd
 
 ## Architecture
-[tlosint - Attacker] --SSH--> [Ubuntu - Victim] --> [Wazuh Manager]
+[linuxVM - Attacker] --SSH--> [Ubuntu - Victim] --> [Wazuh Manager]
 
 ## Attacks Detected
 1. whoami - Rule 100101 - Level 10 - MITRE T1087
