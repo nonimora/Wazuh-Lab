@@ -1,0 +1,19 @@
+## First rule - delete all
+-D
+
+## Increase the buffers to survive stress events.
+## Make this bigger for busy systems
+-b 8192
+
+## This determine how long to wait in burst of events
+--backlog_wait_time 60000
+
+## Set failure mode to syslog
+-f 1
+
+-a exit,always -F arch=b64 -S execve -k audit-wazuh-c
+# commande explination : 
+# -a = add new rule / exit = when the command end collect the command and save it / always = run always 
+# -F = filter only "arch=64" like only arch 64bit
+# -S = syscall -> like whats the function do u wanna watch / execve : the function run any program in linux 
+# -k = key : name or tag / audit-wazuh-c = name of this rule

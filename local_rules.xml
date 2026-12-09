@@ -1,0 +1,20 @@
+<group name="local,">
+  <rule id="100101" level="10">
+    <if_sid>80792</if_sid>
+    <field name="audit.exe">whoami</field>
+    <description>Whoami executed - Discovery</description>
+    <mitre><id>T1087</id></mitre>
+  </rule>
+  <rule id="100102" level="12">
+    <if_sid>80792</if_sid>
+    <field name="audit.exe">cat</field>
+    <description>Cat executed - Credential Access</description>
+    <mitre><id>T1003</id></mitre>
+  </rule>
+  <rule id="100103" level="7">
+    <if_sid>80792</if_sid>
+    <field name="audit.exe">id</field>
+    <description>Id executed - Discovery</description>
+    <mitre><id>T1087</id></mitre>
+  </rule>
+</group>
